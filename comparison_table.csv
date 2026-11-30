@@ -1,0 +1,6 @@
+Model,BLEU_1,BLEU_2,BLEU_3,BLEU_4,METEOR,ROUGE_L,Trainable params (M),Frozen params (M)
+"R2Gen (reported, 5-run avg; Chen et al. 2020)",0.470,0.304,0.219,0.165,0.187,0.371,76.6-90.8,-
+"Ours, seed 42 (beam 5, 3-gram block, a=1.4)",0.477,0.312,0.231,0.182,0.196,0.371,97.3,86.6
+"Ours, seed 43 (beam 5, 3-gram block, a=1.4)",0.478,0.308,0.222,0.170,0.194,0.364,97.3,86.6
+"Ours, seed 44 (beam 5, 3-gram block, a=1.4)",0.503,0.322,0.222,0.163,0.206,0.374,97.3,86.6
+"Ours, mean ± std over 3 seeds",0.486 ± 0.015,0.314 ± 0.007,0.225 ± 0.005,0.171 ± 0.010,0.198 ± 0.006,0.370 ± 0.005,97.3,86.6
