@@ -5,7 +5,7 @@
 ### Objective 
 This project tests whether a small model built from pretrained parts can match a specialized model for radiology report generation. I use a frozen chest x-ray encoder (Rad-DINO) and a small pretrained language model (DistilGPT2), train new projection and cross-attention layers, fine-tune the language model, and compare against R2Gen's reported results on IU X-Ray under the same evaluation protocol. 
 
-
+### Files 
 - MRP_code.ipynb: code (directly run in google colab with a T4 GPU).   
 - results: all relevant outputs, including case review figures (failure, normal, partial success), performance comparison table, and a bar chart for performance.     
 - MRP_presentation_bozhou.pdf: slides for final presentation.  
